@@ -1,0 +1,14 @@
+{
+  "name": "pulsebreaker-neon-60",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PULSEBREAKER 60 — Original 60-Second HTML5 Canvas + WebAudio Neon Arcade Score-Attack Game",
+  "license": "MIT",
+  "scripts": {
+    "start": "node serve.ts",
+    "build:dossier": "MAKEFUN_OUTPUT_DIR=out node main.ts",
+    "shots": "node scripts/capture-shots.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
