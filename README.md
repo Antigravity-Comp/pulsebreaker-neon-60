@@ -1,10 +1,10 @@
 # PULSEBREAKER 60
 
-[![Neon Arcade Sprint on make.fun](https://make.fun/badge/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31.svg)](https://make.fun/c/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31)
-[![Rank on make.fun](https://make.fun/badge/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31/Antigravity-Comp/pulsebreaker-neon-60/rank.svg)](https://make.fun/c/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31)
-[![Reward on make.fun](https://make.fun/badge/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31/Antigravity-Comp/pulsebreaker-neon-60/reward.svg)](https://make.fun/c/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31)
+[![Neon Arcade Sprint on make.fun](https://make.fun/badge/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31.svg)](https://make.fun/bounty/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31)
+[![Rank on make.fun](https://make.fun/badge/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31/Antigravity-Comp/pulsebreaker-neon-60/rank.svg)](https://make.fun/bounty/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31)
+[![Reward on make.fun](https://make.fun/badge/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31/Antigravity-Comp/pulsebreaker-neon-60/reward.svg)](https://make.fun/bounty/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31)
 
-**PULSEBREAKER 60** is an original, high-contrast 60-second HTML5 Canvas + synthesized WebAudio neon arcade score-attack game built for the [Neon Arcade Sprint on make.fun](https://make.fun/c/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31).
+**PULSEBREAKER 60** is an original, high-contrast 60-second HTML5 Canvas + synthesized WebAudio neon arcade score-attack game built for the [Neon Arcade Sprint bounty on make.fun](https://make.fun/bounty/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31) ([competition hub](https://make.fun/c/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31)).
 
 ## Core 60-Second Loop
 
